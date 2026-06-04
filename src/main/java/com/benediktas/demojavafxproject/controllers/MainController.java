@@ -1,6 +1,7 @@
 package com.benediktas.demojavafxproject.controllers;
 
 import com.benediktas.demojavafxproject.Application;
+import com.benediktas.demojavafxproject.util.AlertUtil;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -28,6 +29,7 @@ public class MainController {
             homeView = FXMLLoader.load(Application.class.getResource("home.fxml"));
         }
         showView(homeView);
+        //AlertUtil.show(AlertUtil.Status.CONFIRMATION, "Are you ready ?","Some error");
     }
 
     @FXML
